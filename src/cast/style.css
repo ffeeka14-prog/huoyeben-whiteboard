@@ -1,0 +1,16 @@
+*{box-sizing:border-box}
+body{margin:0;background:#eef2f7;color:#182b40;font:16px 'Microsoft YaHei',system-ui,sans-serif}
+header{padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:55px;background:#172d43;color:white}
+header span{font-size:14px;text-align:right;flex:1}
+button,input{font:inherit;border:1px solid #8298ac;border-radius:8px;padding:7px 12px;min-height:40px}
+button{background:#fff;color:#172d43;cursor:pointer}
+[hidden]{display:none!important}
+.sender main{max-width:680px;padding:16px;margin:0 auto}
+#pairing{padding:16px;background:#fff;border-radius:12px}
+#pairing label{display:block;margin-bottom:8px}
+#code{width:10em;letter-spacing:.15em}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+canvas{display:block;background:#fff}
+#pad{width:100%;aspect-ratio:210/297;touch-action:none;border:1px solid #9fb1c3}
+#screen{position:absolute;top:55px;right:0;bottom:0;left:0;overflow:hidden}
+#paper{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);box-shadow:0 2px 20px #0003}

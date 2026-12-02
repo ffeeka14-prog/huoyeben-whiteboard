@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>活页本+ 投屏发送</title>
+<link rel="stylesheet" href="/cast/style.css">
+<body class="sender">
+  <header><strong>活页本+ 投屏发送</strong><span id="status" role="status"></span></header>
+  <main>
+    <section id="pairing">
+      <label for="code">电脑窗口里的 8 位配对码</label>
+      <input id="code" type="text" spellcheck="false" inputmode="numeric" pattern="[0-9]{8}" maxlength="8" autocomplete="off" required>
+      <div class="actions"><button id="board" type="button">打开临时白板</button><button id="notebook" type="button" hidden>打开活页本+</button></div>
+    </section>
+    <section id="drawing" hidden>
+      <div class="actions"><button id="undo" type="button">撤销</button><button id="clear" type="button">清空白板</button><button id="stop" type="button">结束投屏</button></div>
+      <canvas id="pad" aria-label="临时书写区"></canvas>
+    </section>
+  </main>
+  <script src="/cast/sender.js" defer></script>
+</body>
+</html>
